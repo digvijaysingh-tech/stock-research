@@ -1,19 +1,11 @@
 {
-  "generatedAt": "2026-11-29T12:59:28.831Z",
+  "generatedAt": "2026-11-29T22:31:07.085Z",
   "universeSize": 69,
   "scanned": 68,
   "failed": [
     "LTIMINDTREE"
   ],
   "gainers": [
-    {
-      "sym": "TECHM",
-      "name": "TECH MAHINDRA LIMITED",
-      "price": 1813.9,
-      "dayChg": 95.6,
-      "ret1m": 104.2,
-      "nearHighPct": 194.06
-    },
     {
       "sym": "VEDL",
       "name": "VEDANTA LIMITED",
@@ -69,6 +61,14 @@
       "dayChg": 0.64,
       "ret1m": -0.26,
       "nearHighPct": 72.95
+    },
+    {
+      "sym": "SIEMENS",
+      "name": "SIEMENS LTD",
+      "price": 3595,
+      "dayChg": 0.51,
+      "ret1m": 6.58,
+      "nearHighPct": 86.64
     }
   ],
   "losers": [
@@ -138,26 +138,6 @@
     }
   ],
   "watchlist": [
-    {
-      "sym": "TECHM",
-      "name": "TECH MAHINDRA LIMITED",
-      "price": 1813.9,
-      "dayChg": 95.6,
-      "score": 95,
-      "nearHighPct": 194.06,
-      "volSurge": 0.9,
-      "ret1m": 104.2,
-      "hi52": 934.7,
-      "lo52": 652.05,
-      "reasons": [
-        "Above 200-day average (uptrend)",
-        "Above 50-day average",
-        "Above 20-day average",
-        "At 194% of 52-week high — breakout zone",
-        "Strong 1-month momentum (+104%)",
-        "Tight consolidation — coiled for a move"
-      ]
-    },
     {
       "sym": "DRREDDY",
       "name": "DR. REDDY S LABORATORIES",
@@ -272,6 +252,25 @@
         "Above 20-day average",
         "Approaching 52-week high (96%)",
         "Strong 1-month momentum (+11%)",
+        "Tight consolidation — coiled for a move"
+      ]
+    },
+    {
+      "sym": "TECHM",
+      "name": "TECH MAHINDRA LIMITED",
+      "price": 906.95,
+      "dayChg": -2.2,
+      "score": 80,
+      "nearHighPct": 97.03,
+      "volSurge": 0.9,
+      "ret1m": 2.1,
+      "hi52": 934.7,
+      "lo52": 652.05,
+      "reasons": [
+        "Above 200-day average (uptrend)",
+        "Above 50-day average",
+        "Above 20-day average",
+        "At 97% of 52-week high — breakout zone",
         "Tight consolidation — coiled for a move"
       ]
     },
