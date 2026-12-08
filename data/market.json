@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:29:11.425Z",
+  "generatedAt": "2026-12-08T10:06:11.017Z",
   "universeSize": 69,
   "scanned": 68,
   "failed": [
@@ -7,68 +7,68 @@
   ],
   "gainers": [
     {
+      "sym": "TITAN",
+      "name": "TITAN COMPANY LIMITED",
+      "price": 4818,
+      "dayChg": 3.2,
+      "ret1m": -3.64,
+      "nearHighPct": 92.89
+    },
+    {
       "sym": "HCLTECH",
       "name": "HCL TECHNOLOGIES LTD",
-      "price": 1512,
-      "dayChg": 9.68,
-      "ret1m": 7.62,
-      "nearHighPct": 84.94
+      "price": 1553.9,
+      "dayChg": 2.77,
+      "ret1m": 7.91,
+      "nearHighPct": 87.29
     },
     {
-      "sym": "TECHM",
-      "name": "TECH MAHINDRA LIMITED",
-      "price": 963.05,
-      "dayChg": 7.48,
-      "ret1m": 8.03,
-      "nearHighPct": 101.11
+      "sym": "HEROMOTOCO",
+      "name": "HERO MOTOCORP LIMITED",
+      "price": 5551,
+      "dayChg": 2.51,
+      "ret1m": 0.69,
+      "nearHighPct": 87.4
     },
     {
-      "sym": "TCS",
-      "name": "TATA CONSULTANCY SERV LT",
-      "price": 2664.6,
-      "dayChg": 6.58,
-      "ret1m": 9.38,
-      "nearHighPct": 79.54
-    },
-    {
-      "sym": "INFY",
-      "name": "INFOSYS LIMITED",
-      "price": 1221.9,
-      "dayChg": 6.09,
-      "ret1m": 8.31,
-      "nearHighPct": 70.71
-    },
-    {
-      "sym": "BANKBARODA",
-      "name": "BANK OF BARODA",
-      "price": 292.35,
-      "dayChg": 5.6,
-      "ret1m": 19.15,
-      "nearHighPct": 89.82
-    },
-    {
-      "sym": "WIPRO",
-      "name": "WIPRO LTD",
-      "price": 200.9,
-      "dayChg": 5.43,
-      "ret1m": 3.26,
-      "nearHighPct": 73.56
-    },
-    {
-      "sym": "PNB",
-      "name": "PUNJAB NATIONAL BANK",
-      "price": 151.8,
-      "dayChg": 4.19,
-      "ret1m": 24,
-      "nearHighPct": 97
+      "sym": "CHOLAFIN",
+      "name": "CHOLAMANDALAM IN & FIN CO",
+      "price": 1752,
+      "dayChg": 2.05,
+      "ret1m": -1.85,
+      "nearHighPct": 89.73
     },
     {
       "sym": "GAIL",
       "name": "GAIL (INDIA) LTD",
-      "price": 196.41,
-      "dayChg": 3.4,
-      "ret1m": 5.47,
-      "nearHighPct": 102.14
+      "price": 199.89,
+      "dayChg": 1.77,
+      "ret1m": 7.59,
+      "nearHighPct": 100
+    },
+    {
+      "sym": "BAJAJFINSV",
+      "name": "BAJAJ FINSERV LTD.",
+      "price": 1830.1,
+      "dayChg": 1.72,
+      "ret1m": -1.86,
+      "nearHighPct": 86.39
+    },
+    {
+      "sym": "TATASTEEL",
+      "name": "TATA STEEL LIMITED",
+      "price": 165.26,
+      "dayChg": 1.7,
+      "ret1m": -11.29,
+      "nearHighPct": 73.65
+    },
+    {
+      "sym": "DLF",
+      "name": "DLF LIMITED",
+      "price": 799,
+      "dayChg": 1.65,
+      "ret1m": 6.12,
+      "nearHighPct": 97.92
     }
   ],
   "losers": [
@@ -76,85 +76,85 @@
       "sym": "ICICIPRULI",
       "name": "ICICI LIFE INSURANCE LTD",
       "price": 431,
-      "dayChg": -9.93,
-      "ret1m": 1.88,
+      "dayChg": -8.88,
+      "ret1m": 0.78,
       "nearHighPct": 81.98
     },
     {
-      "sym": "TRENT",
-      "name": "TRENT LTD",
-      "price": 3321.1,
-      "dayChg": -3.6,
-      "ret1m": 8.53,
-      "nearHighPct": 76.55
+      "sym": "ADANIPOWER",
+      "name": "ADANI POWER LTD",
+      "price": 186.6,
+      "dayChg": -5.64,
+      "ret1m": -8.66,
+      "nearHighPct": 73.41
     },
     {
-      "sym": "CHOLAFIN",
-      "name": "CHOLAMANDALAM IN & FIN CO",
-      "price": 1716.8,
-      "dayChg": -3.28,
-      "ret1m": 3.55,
-      "nearHighPct": 87.93
+      "sym": "BEL",
+      "name": "BHARAT ELECTRONICS LTD",
+      "price": 407.55,
+      "dayChg": -3.17,
+      "ret1m": 2.92,
+      "nearHighPct": 86.08
     },
     {
-      "sym": "SHREECEM",
-      "name": "SHREE CEMENT LIMITED",
-      "price": 24000,
-      "dayChg": -3.19,
-      "ret1m": -0.72,
-      "nearHighPct": 85.44
+      "sym": "GODREJCP",
+      "name": "GODREJ CONSUMER PRODUCTS",
+      "price": 900.25,
+      "dayChg": -2.68,
+      "ret1m": 5.79,
+      "nearHighPct": 70.67
     },
     {
-      "sym": "SIEMENS",
-      "name": "SIEMENS LTD",
-      "price": 3672,
-      "dayChg": -2.47,
-      "ret1m": 4.65,
-      "nearHighPct": 88.49
+      "sym": "ADANIENT",
+      "name": "ADANI ENTERPRISES LIMITED",
+      "price": 2558.5,
+      "dayChg": -2.12,
+      "ret1m": -6.82,
+      "nearHighPct": 78.84
     },
     {
-      "sym": "PIDILITIND",
-      "name": "PIDILITE INDUSTRIES LTD",
-      "price": 1552.9,
-      "dayChg": -2.28,
-      "ret1m": 2.83,
-      "nearHighPct": 90.95
+      "sym": "NTPC",
+      "name": "NTPC LTD",
+      "price": 321.8,
+      "dayChg": -2.11,
+      "ret1m": -0.51,
+      "nearHighPct": 77.65
     },
     {
-      "sym": "AMBUJACEM",
-      "name": "AMBUJA CEMENTS LTD",
-      "price": 367.1,
-      "dayChg": -2.07,
-      "ret1m": -2.35,
-      "nearHighPct": 64.06
+      "sym": "AXISBANK",
+      "name": "AXIS BANK LIMITED",
+      "price": 1430.3,
+      "dayChg": -1.63,
+      "ret1m": 8.12,
+      "nearHighPct": 97.78
     },
     {
-      "sym": "DLF",
-      "name": "DLF LIMITED",
-      "price": 786,
-      "dayChg": -1.88,
-      "ret1m": 9.17,
-      "nearHighPct": 96.32
+      "sym": "DIVISLAB",
+      "name": "DIVI S LABORATORIES LTD",
+      "price": 12696,
+      "dayChg": -1.39,
+      "ret1m": 23.02,
+      "nearHighPct": 97.74
     }
   ],
   "watchlist": [
     {
       "sym": "DRREDDY",
       "name": "DR. REDDY S LABORATORIES",
-      "price": 1437,
-      "dayChg": 2.28,
+      "price": 1446,
+      "dayChg": 0.63,
       "score": 96,
-      "nearHighPct": 101.56,
-      "volSurge": 1.4,
-      "ret1m": 4.59,
-      "hi52": 1414.9,
+      "nearHighPct": 99.57,
+      "volSurge": 1.7,
+      "ret1m": 5.32,
+      "hi52": 1452.3,
       "lo52": 1101,
       "reasons": [
         "Above 200-day average (uptrend)",
         "Above 50-day average",
         "Above 20-day average",
-        "At 102% of 52-week high — breakout zone",
-        "Rising volume (1.4x avg)",
+        "At 100% of 52-week high — breakout zone",
+        "Rising volume (1.7x avg)",
         "Positive 1-month momentum (+5%)",
         "Tight consolidation — coiled for a move"
       ]
@@ -162,100 +162,19 @@
     {
       "sym": "ICICIBANK",
       "name": "ICICI BANK LTD.",
-      "price": 1652.2,
-      "dayChg": 0.56,
-      "score": 95,
-      "nearHighPct": 98.05,
+      "price": 1665.2,
+      "dayChg": 0.79,
+      "score": 88,
+      "nearHighPct": 98.82,
       "volSurge": 0.7,
-      "ret1m": 16.02,
+      "ret1m": 5.98,
       "hi52": 1685.1,
       "lo52": 1187.6,
       "reasons": [
         "Above 200-day average (uptrend)",
         "Above 50-day average",
         "Above 20-day average",
-        "At 98% of 52-week high — breakout zone",
-        "Strong 1-month momentum (+16%)",
-        "Tight consolidation — coiled for a move"
-      ]
-    },
-    {
-      "sym": "ETERNAL",
-      "name": "ETERNAL LIMITED",
-      "price": 379,
-      "dayChg": 0.81,
-      "score": 95,
-      "nearHighPct": 99.21,
-      "volSurge": 0.6,
-      "ret1m": 10.01,
-      "hi52": 382,
-      "lo52": 212.6,
-      "reasons": [
-        "Above 200-day average (uptrend)",
-        "Above 50-day average",
-        "Above 20-day average",
         "At 99% of 52-week high — breakout zone",
-        "Strong 1-month momentum (+10%)",
-        "Tight consolidation — coiled for a move"
-      ]
-    },
-    {
-      "sym": "TECHM",
-      "name": "TECH MAHINDRA LIMITED",
-      "price": 963.05,
-      "dayChg": 7.48,
-      "score": 88,
-      "nearHighPct": 101.11,
-      "volSurge": 1,
-      "ret1m": 8.03,
-      "hi52": 952.45,
-      "lo52": 652.05,
-      "reasons": [
-        "Above 200-day average (uptrend)",
-        "Above 50-day average",
-        "Above 20-day average",
-        "At 101% of 52-week high — breakout zone",
-        "Positive 1-month momentum (+8%)",
-        "Tight consolidation — coiled for a move"
-      ]
-    },
-    {
-      "sym": "GAIL",
-      "name": "GAIL (INDIA) LTD",
-      "price": 196.41,
-      "dayChg": 3.4,
-      "score": 88,
-      "nearHighPct": 102.14,
-      "volSurge": 1.1,
-      "ret1m": 5.47,
-      "hi52": 192.3,
-      "lo52": 134.36,
-      "reasons": [
-        "Above 200-day average (uptrend)",
-        "Above 50-day average",
-        "Above 20-day average",
-        "At 102% of 52-week high — breakout zone",
-        "Positive 1-month momentum (+5%)",
-        "Tight consolidation — coiled for a move"
-      ]
-    },
-    {
-      "sym": "CIPLA",
-      "name": "CIPLA LTD",
-      "price": 1488,
-      "dayChg": 1.64,
-      "score": 86,
-      "nearHighPct": 96.64,
-      "volSurge": 1.5,
-      "ret1m": 6.13,
-      "hi52": 1539.7,
-      "lo52": 1165.7,
-      "reasons": [
-        "Above 200-day average (uptrend)",
-        "Above 50-day average",
-        "Above 20-day average",
-        "Approaching 52-week high (97%)",
-        "Rising volume (1.5x avg)",
         "Positive 1-month momentum (+6%)",
         "Tight consolidation — coiled for a move"
       ]
@@ -263,77 +182,160 @@
     {
       "sym": "AXISBANK",
       "name": "AXIS BANK LIMITED",
-      "price": 1454,
-      "dayChg": 3.3,
-      "score": 85,
-      "nearHighPct": 99.41,
-      "volSurge": 0.9,
-      "ret1m": 18.02,
+      "price": 1430.3,
+      "dayChg": -1.63,
+      "score": 88,
+      "nearHighPct": 97.78,
+      "volSurge": 1,
+      "ret1m": 8.12,
       "hi52": 1462.7,
       "lo52": 1150.3,
       "reasons": [
         "Above 200-day average (uptrend)",
         "Above 50-day average",
         "Above 20-day average",
-        "At 99% of 52-week high — breakout zone",
-        "Strong 1-month momentum (+18%)"
+        "At 98% of 52-week high — breakout zone",
+        "Positive 1-month momentum (+8%)",
+        "Tight consolidation — coiled for a move"
       ]
     },
     {
-      "sym": "KOTAKBANK",
-      "name": "KOTAK MAHINDRA BANK LTD",
-      "price": 522.4,
-      "dayChg": 0.98,
-      "score": 85,
-      "nearHighPct": 97.27,
-      "volSurge": 0.8,
-      "ret1m": 13.71,
-      "hi52": 537.05,
-      "lo52": 345.5,
+      "sym": "CIPLA",
+      "name": "CIPLA LTD",
+      "price": 1496,
+      "dayChg": 0.54,
+      "score": 88,
+      "nearHighPct": 97.16,
+      "volSurge": 1.1,
+      "ret1m": 6.02,
+      "hi52": 1539.7,
+      "lo52": 1165.7,
       "reasons": [
         "Above 200-day average (uptrend)",
         "Above 50-day average",
         "Above 20-day average",
         "At 97% of 52-week high — breakout zone",
-        "Strong 1-month momentum (+14%)"
+        "Positive 1-month momentum (+6%)",
+        "Tight consolidation — coiled for a move"
       ]
     },
     {
-      "sym": "DIVISLAB",
-      "name": "DIVI S LABORATORIES LTD",
-      "price": 12875,
-      "dayChg": 1.53,
-      "score": 85,
-      "nearHighPct": 99.61,
-      "volSurge": 0.9,
-      "ret1m": 28.27,
-      "hi52": 12926,
-      "lo52": 5647.5,
+      "sym": "GAIL",
+      "name": "GAIL (INDIA) LTD",
+      "price": 199.89,
+      "dayChg": 1.77,
+      "score": 88,
+      "nearHighPct": 100,
+      "volSurge": 1.2,
+      "ret1m": 7.59,
+      "hi52": 199.9,
+      "lo52": 134.36,
       "reasons": [
         "Above 200-day average (uptrend)",
         "Above 50-day average",
         "Above 20-day average",
         "At 100% of 52-week high — breakout zone",
-        "Strong 1-month momentum (+28%)"
+        "Positive 1-month momentum (+8%)",
+        "Tight consolidation — coiled for a move"
       ]
     },
     {
-      "sym": "PNB",
-      "name": "PUNJAB NATIONAL BANK",
-      "price": 151.8,
-      "dayChg": 4.19,
-      "score": 85,
-      "nearHighPct": 97,
+      "sym": "DLF",
+      "name": "DLF LIMITED",
+      "price": 799,
+      "dayChg": 1.65,
+      "score": 88,
+      "nearHighPct": 97.92,
       "volSurge": 0.7,
-      "ret1m": 24,
-      "hi52": 156.49,
-      "lo52": 98.5,
+      "ret1m": 6.12,
+      "hi52": 816,
+      "lo52": 489.4,
       "reasons": [
         "Above 200-day average (uptrend)",
         "Above 50-day average",
         "Above 20-day average",
-        "At 97% of 52-week high — breakout zone",
-        "Strong 1-month momentum (+24%)"
+        "At 98% of 52-week high — breakout zone",
+        "Positive 1-month momentum (+6%)",
+        "Tight consolidation — coiled for a move"
+      ]
+    },
+    {
+      "sym": "ETERNAL",
+      "name": "ETERNAL LIMITED",
+      "price": 377.85,
+      "dayChg": -0.3,
+      "score": 88,
+      "nearHighPct": 98.57,
+      "volSurge": 0.6,
+      "ret1m": 4.05,
+      "hi52": 383.35,
+      "lo52": 212.6,
+      "reasons": [
+        "Above 200-day average (uptrend)",
+        "Above 50-day average",
+        "Above 20-day average",
+        "At 99% of 52-week high — breakout zone",
+        "Positive 1-month momentum (+4%)",
+        "Tight consolidation — coiled for a move"
+      ]
+    },
+    {
+      "sym": "TECHM",
+      "name": "TECH MAHINDRA LIMITED",
+      "price": 956,
+      "dayChg": -0.73,
+      "score": 86,
+      "nearHighPct": 99.17,
+      "volSurge": 1.9,
+      "ret1m": 4.42,
+      "hi52": 964,
+      "lo52": 652.05,
+      "reasons": [
+        "Above 200-day average (uptrend)",
+        "Above 50-day average",
+        "Above 20-day average",
+        "At 99% of 52-week high — breakout zone",
+        "Rising volume (1.9x avg)",
+        "Positive 1-month momentum (+4%)"
+      ]
+    },
+    {
+      "sym": "SBIN",
+      "name": "STATE BANK OF INDIA",
+      "price": 1127.8,
+      "dayChg": -0.18,
+      "score": 85,
+      "nearHighPct": 91.34,
+      "volSurge": 0.6,
+      "ret1m": 10.73,
+      "hi52": 1234.7,
+      "lo52": 933.9,
+      "reasons": [
+        "Above 200-day average (uptrend)",
+        "Above 50-day average",
+        "Above 20-day average",
+        "Approaching 52-week high (91%)",
+        "Strong 1-month momentum (+11%)",
+        "Tight consolidation — coiled for a move"
+      ]
+    },
+    {
+      "sym": "DIVISLAB",
+      "name": "DIVI S LABORATORIES LTD",
+      "price": 12696,
+      "dayChg": -1.39,
+      "score": 85,
+      "nearHighPct": 97.74,
+      "volSurge": 0.7,
+      "ret1m": 23.02,
+      "hi52": 12990,
+      "lo52": 5647.5,
+      "reasons": [
+        "Above 200-day average (uptrend)",
+        "Above 50-day average",
+        "Above 20-day average",
+        "At 98% of 52-week high — breakout zone",
+        "Strong 1-month momentum (+23%)"
       ]
     }
   ]
