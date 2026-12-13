@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:44:57.160Z",
+  "generatedAt": "2026-12-13T12:02:02.154Z",
   "universeSize": 69,
   "scanned": 68,
   "failed": [
@@ -259,26 +259,6 @@
       ]
     },
     {
-      "sym": "GAIL",
-      "name": "GAIL (INDIA) LTD",
-      "price": 201.72,
-      "dayChg": 0.17,
-      "score": 88,
-      "nearHighPct": 99.37,
-      "volSurge": 1.2,
-      "ret1m": 7.35,
-      "hi52": 203,
-      "lo52": 134.36,
-      "reasons": [
-        "Above 200-day average (uptrend)",
-        "Above 50-day average",
-        "Above 20-day average",
-        "At 99% of 52-week high — breakout zone",
-        "Positive 1-month momentum (+7%)",
-        "Tight consolidation — coiled for a move"
-      ]
-    },
-    {
       "sym": "DLF",
       "name": "DLF LIMITED",
       "price": 798.8,
@@ -295,6 +275,26 @@
         "Above 20-day average",
         "At 98% of 52-week high — breakout zone",
         "Positive 1-month momentum (+4%)",
+        "Tight consolidation — coiled for a move"
+      ]
+    },
+    {
+      "sym": "GAIL",
+      "name": "GAIL (INDIA) LTD",
+      "price": 201.72,
+      "dayChg": 0.17,
+      "score": 88,
+      "nearHighPct": 99.37,
+      "volSurge": 1.2,
+      "ret1m": 7.35,
+      "hi52": 203,
+      "lo52": 134.36,
+      "reasons": [
+        "Above 200-day average (uptrend)",
+        "Above 50-day average",
+        "Above 20-day average",
+        "At 99% of 52-week high — breakout zone",
+        "Positive 1-month momentum (+7%)",
         "Tight consolidation — coiled for a move"
       ]
     },
