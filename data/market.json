@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:13:33.826Z",
+  "generatedAt": "2026-12-19T13:53:44.016Z",
   "universeSize": 69,
   "scanned": 68,
   "failed": [
@@ -76,17 +76,9 @@
       "sym": "ICICIPRULI",
       "name": "ICICI LIFE INSURANCE LTD",
       "price": 431,
-      "dayChg": -7.74,
-      "ret1m": -3,
+      "dayChg": -5.32,
+      "ret1m": -5.48,
       "nearHighPct": 81.98
-    },
-    {
-      "sym": "DABUR",
-      "name": "DABUR INDIA LTD",
-      "price": 394.05,
-      "dayChg": -1.93,
-      "ret1m": 3.9,
-      "nearHighPct": 73.79
     },
     {
       "sym": "BHARTIARTL",
@@ -113,14 +105,6 @@
       "nearHighPct": 94.9
     },
     {
-      "sym": "PIDILITIND",
-      "name": "PIDILITE INDUSTRIES LTD",
-      "price": 1602.3,
-      "dayChg": -1.58,
-      "ret1m": 4.71,
-      "nearHighPct": 93.84
-    },
-    {
       "sym": "ICICIBANK",
       "name": "ICICI BANK LTD.",
       "price": 1636.3,
@@ -135,6 +119,22 @@
       "dayChg": -1.31,
       "ret1m": 4.08,
       "nearHighPct": 90.55
+    },
+    {
+      "sym": "HDFCLIFE",
+      "name": "HDFC LIFE INS CO LTD",
+      "price": 596.7,
+      "dayChg": -1.21,
+      "ret1m": 3.41,
+      "nearHighPct": 76.51
+    },
+    {
+      "sym": "AMBUJACEM",
+      "name": "AMBUJA CEMENTS LTD",
+      "price": 341,
+      "dayChg": -1.12,
+      "ret1m": -14.06,
+      "nearHighPct": 59.5
     }
   ],
   "watchlist": [
@@ -175,6 +175,26 @@
         "Above 20-day average",
         "At 100% of 52-week high — breakout zone",
         "Strong 1-month momentum (+12%)",
+        "Tight consolidation — coiled for a move"
+      ]
+    },
+    {
+      "sym": "APOLLOHOSP",
+      "name": "APOLLO HOSPITALS ENTER. L",
+      "price": 9628,
+      "dayChg": 0.55,
+      "score": 95,
+      "nearHighPct": 99.05,
+      "volSurge": 0.7,
+      "ret1m": 10.19,
+      "hi52": 9720,
+      "lo52": 6696.5,
+      "reasons": [
+        "Above 200-day average (uptrend)",
+        "Above 50-day average",
+        "Above 20-day average",
+        "At 99% of 52-week high — breakout zone",
+        "Strong 1-month momentum (+10%)",
         "Tight consolidation — coiled for a move"
       ]
     },
@@ -243,11 +263,11 @@
       "sym": "EICHERMOT",
       "name": "EICHER MOTORS LTD",
       "price": 8411,
-      "dayChg": -0.23,
+      "dayChg": 0.66,
       "score": 88,
       "nearHighPct": 98.66,
-      "volSurge": 0.7,
-      "ret1m": 9.23,
+      "volSurge": 0.6,
+      "ret1m": 4.37,
       "hi52": 8525,
       "lo52": 6442,
       "reasons": [
@@ -255,27 +275,7 @@
         "Above 50-day average",
         "Above 20-day average",
         "At 99% of 52-week high — breakout zone",
-        "Positive 1-month momentum (+9%)",
-        "Tight consolidation — coiled for a move"
-      ]
-    },
-    {
-      "sym": "APOLLOHOSP",
-      "name": "APOLLO HOSPITALS ENTER. L",
-      "price": 9628,
-      "dayChg": 0.65,
-      "score": 88,
-      "nearHighPct": 99.58,
-      "volSurge": 0.9,
-      "ret1m": 9.15,
-      "hi52": 9669,
-      "lo52": 6696.5,
-      "reasons": [
-        "Above 200-day average (uptrend)",
-        "Above 50-day average",
-        "Above 20-day average",
-        "At 100% of 52-week high — breakout zone",
-        "Positive 1-month momentum (+9%)",
+        "Positive 1-month momentum (+4%)",
         "Tight consolidation — coiled for a move"
       ]
     },
@@ -283,11 +283,11 @@
       "sym": "DIVISLAB",
       "name": "DIVI S LABORATORIES LTD",
       "price": 12655,
-      "dayChg": 0.42,
+      "dayChg": -0.62,
       "score": 85,
       "nearHighPct": 97.05,
       "volSurge": 0.8,
-      "ret1m": 14.54,
+      "ret1m": 13.21,
       "hi52": 13039,
       "lo52": 5647.5,
       "reasons": [
@@ -295,7 +295,7 @@
         "Above 50-day average",
         "Above 20-day average",
         "At 97% of 52-week high — breakout zone",
-        "Strong 1-month momentum (+15%)"
+        "Strong 1-month momentum (+13%)"
       ]
     },
     {
@@ -321,11 +321,11 @@
       "sym": "KOTAKBANK",
       "name": "KOTAK MAHINDRA BANK LTD",
       "price": 520.85,
-      "dayChg": 0.74,
+      "dayChg": 0.38,
       "score": 78,
       "nearHighPct": 96.98,
-      "volSurge": 0.8,
-      "ret1m": 5.25,
+      "volSurge": 0.9,
+      "ret1m": 3.55,
       "hi52": 537.05,
       "lo52": 345.5,
       "reasons": [
@@ -333,7 +333,7 @@
         "Above 50-day average",
         "Above 20-day average",
         "Approaching 52-week high (97%)",
-        "Positive 1-month momentum (+5%)",
+        "Positive 1-month momentum (+4%)",
         "Tight consolidation — coiled for a move"
       ]
     }
