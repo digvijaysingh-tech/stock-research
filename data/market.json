@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:08:25.649Z",
+  "generatedAt": "2026-12-21T04:25:29.882Z",
   "universeSize": 69,
   "scanned": 68,
   "failed": [
@@ -7,68 +7,68 @@
   ],
   "gainers": [
     {
-      "sym": "SUNPHARMA",
-      "name": "SUN PHARMACEUTICAL IND L",
-      "price": 2170.8,
-      "dayChg": 4.62,
-      "ret1m": 14.25,
-      "nearHighPct": 99.76
+      "sym": "BEL",
+      "name": "BHARAT ELECTRONICS LTD",
+      "price": 426.7,
+      "dayChg": 1.79,
+      "ret1m": 6.14,
+      "nearHighPct": 90.13
     },
     {
-      "sym": "CIPLA",
-      "name": "CIPLA LTD",
-      "price": 1589.5,
-      "dayChg": 4.54,
-      "ret1m": 12.05,
-      "nearHighPct": 99.66
+      "sym": "INFY",
+      "name": "INFOSYS LIMITED",
+      "price": 1118.4,
+      "dayChg": 1.77,
+      "ret1m": 1.86,
+      "nearHighPct": 64.72
     },
     {
-      "sym": "BANKBARODA",
-      "name": "BANK OF BARODA",
-      "price": 303,
-      "dayChg": 4.07,
-      "ret1m": 5.98,
-      "nearHighPct": 93.09
+      "sym": "WIPRO",
+      "name": "WIPRO LTD",
+      "price": 189.45,
+      "dayChg": 1.42,
+      "ret1m": 2.02,
+      "nearHighPct": 69.37
     },
     {
-      "sym": "PNB",
-      "name": "PUNJAB NATIONAL BANK",
-      "price": 148.7,
-      "dayChg": 3.36,
-      "ret1m": -3.97,
-      "nearHighPct": 95.02
+      "sym": "BPCL",
+      "name": "BHARAT PETROLEUM CORP  LT",
+      "price": 299.9,
+      "dayChg": 0.91,
+      "ret1m": -4.52,
+      "nearHighPct": 76.57
     },
     {
-      "sym": "TECHM",
-      "name": "TECH MAHINDRA LIMITED",
-      "price": 960.8,
-      "dayChg": 3.15,
-      "ret1m": 11.53,
-      "nearHighPct": 98.15
+      "sym": "SIEMENS",
+      "name": "SIEMENS LTD",
+      "price": 3778,
+      "dayChg": 0.55,
+      "ret1m": 5.45,
+      "nearHighPct": 91.05
     },
     {
-      "sym": "INDUSINDBK",
-      "name": "INDUSIND BANK LIMITED",
-      "price": 1015.45,
-      "dayChg": 3.02,
-      "ret1m": 9.94,
-      "nearHighPct": 94.21
+      "sym": "TRENT",
+      "name": "TRENT LTD",
+      "price": 3213.3,
+      "dayChg": 0.54,
+      "ret1m": -1.31,
+      "nearHighPct": 74.07
     },
     {
-      "sym": "SBIN",
-      "name": "STATE BANK OF INDIA",
-      "price": 1112,
-      "dayChg": 2.7,
-      "ret1m": -3.81,
-      "nearHighPct": 90.06
+      "sym": "EICHERMOT",
+      "name": "EICHER MOTORS LTD",
+      "price": 8448.5,
+      "dayChg": 0.45,
+      "ret1m": 4.14,
+      "nearHighPct": 99.04
     },
     {
-      "sym": "VEDL",
-      "name": "VEDANTA LIMITED",
-      "price": 230.74,
-      "dayChg": 1.93,
-      "ret1m": -5.32,
-      "nearHighPct": 29.02
+      "sym": "HINDALCO",
+      "name": "HINDALCO  INDUSTRIES  LTD",
+      "price": 929.8,
+      "dayChg": 0.45,
+      "ret1m": 0.03,
+      "nearHighPct": 79.06
     }
   ],
   "losers": [
@@ -81,152 +81,112 @@
       "nearHighPct": 81.98
     },
     {
-      "sym": "BHARTIARTL",
-      "name": "BHARTI AIRTEL LIMITED",
-      "price": 2002.4,
-      "dayChg": -1.75,
-      "ret1m": -6.6,
-      "nearHighPct": 92.15
+      "sym": "ADANIENT",
+      "name": "ADANI ENTERPRISES LIMITED",
+      "price": 2266.5,
+      "dayChg": -5,
+      "ret1m": -16.33,
+      "nearHighPct": 69.85
     },
     {
-      "sym": "DLF",
-      "name": "DLF LIMITED",
-      "price": 793,
-      "dayChg": -1.74,
-      "ret1m": 3.26,
-      "nearHighPct": 97.18
-    },
-    {
-      "sym": "AXISBANK",
-      "name": "AXIS BANK LIMITED",
-      "price": 1405.4,
-      "dayChg": -1.7,
-      "ret1m": 1.78,
-      "nearHighPct": 94.9
-    },
-    {
-      "sym": "ICICIBANK",
-      "name": "ICICI BANK LTD.",
-      "price": 1636.3,
-      "dayChg": -1.4,
-      "ret1m": 1.7,
-      "nearHighPct": 97.1
-    },
-    {
-      "sym": "SIEMENS",
-      "name": "SIEMENS LTD",
-      "price": 3757.3,
-      "dayChg": -1.31,
-      "ret1m": 4.08,
-      "nearHighPct": 90.55
-    },
-    {
-      "sym": "HDFCLIFE",
-      "name": "HDFC LIFE INS CO LTD",
-      "price": 596.7,
-      "dayChg": -1.21,
-      "ret1m": 3.41,
-      "nearHighPct": 76.51
+      "sym": "DRREDDY",
+      "name": "DR. REDDY S LABORATORIES",
+      "price": 1341.1,
+      "dayChg": -3.22,
+      "ret1m": -3.53,
+      "nearHighPct": 92.34
     },
     {
       "sym": "AMBUJACEM",
       "name": "AMBUJA CEMENTS LTD",
-      "price": 341,
-      "dayChg": -1.12,
-      "ret1m": -14.06,
-      "nearHighPct": 59.5
+      "price": 331.2,
+      "dayChg": -2.87,
+      "ret1m": -17.2,
+      "nearHighPct": 57.79
+    },
+    {
+      "sym": "PNB",
+      "name": "PUNJAB NATIONAL BANK",
+      "price": 144.58,
+      "dayChg": -2.77,
+      "ret1m": -6.92,
+      "nearHighPct": 92.39
+    },
+    {
+      "sym": "BANKBARODA",
+      "name": "BANK OF BARODA",
+      "price": 296.2,
+      "dayChg": -2.24,
+      "ret1m": 3.21,
+      "nearHighPct": 91
+    },
+    {
+      "sym": "GODREJCP",
+      "name": "GODREJ CONSUMER PRODUCTS",
+      "price": 871,
+      "dayChg": -2.09,
+      "ret1m": -5.27,
+      "nearHighPct": 68.37
+    },
+    {
+      "sym": "ADANIGREEN",
+      "name": "ADANI GREEN ENERGY LTD",
+      "price": 1099.6,
+      "dayChg": -2.07,
+      "ret1m": -23.37,
+      "nearHighPct": 67.4
     }
   ],
   "watchlist": [
     {
-      "sym": "TECHM",
-      "name": "TECH MAHINDRA LIMITED",
-      "price": 960.8,
-      "dayChg": 3.15,
-      "score": 95,
-      "nearHighPct": 98.15,
-      "volSurge": 0.8,
-      "ret1m": 11.53,
-      "hi52": 978.9,
-      "lo52": 652.05,
-      "reasons": [
-        "Above 200-day average (uptrend)",
-        "Above 50-day average",
-        "Above 20-day average",
-        "At 98% of 52-week high — breakout zone",
-        "Strong 1-month momentum (+12%)",
-        "Tight consolidation — coiled for a move"
-      ]
-    },
-    {
       "sym": "CIPLA",
       "name": "CIPLA LTD",
-      "price": 1589.5,
-      "dayChg": 4.54,
+      "price": 1564.2,
+      "dayChg": -1.59,
       "score": 95,
-      "nearHighPct": 99.66,
-      "volSurge": 1.2,
-      "ret1m": 12.05,
+      "nearHighPct": 98.08,
+      "volSurge": 1,
+      "ret1m": 10.54,
       "hi52": 1594.9,
       "lo52": 1165.7,
       "reasons": [
         "Above 200-day average (uptrend)",
         "Above 50-day average",
         "Above 20-day average",
-        "At 100% of 52-week high — breakout zone",
-        "Strong 1-month momentum (+12%)",
-        "Tight consolidation — coiled for a move"
-      ]
-    },
-    {
-      "sym": "APOLLOHOSP",
-      "name": "APOLLO HOSPITALS ENTER. L",
-      "price": 9628,
-      "dayChg": 0.55,
-      "score": 95,
-      "nearHighPct": 99.05,
-      "volSurge": 0.7,
-      "ret1m": 10.19,
-      "hi52": 9720,
-      "lo52": 6696.5,
-      "reasons": [
-        "Above 200-day average (uptrend)",
-        "Above 50-day average",
-        "Above 20-day average",
-        "At 99% of 52-week high — breakout zone",
-        "Strong 1-month momentum (+10%)",
+        "At 98% of 52-week high — breakout zone",
+        "Strong 1-month momentum (+11%)",
         "Tight consolidation — coiled for a move"
       ]
     },
     {
       "sym": "SUNPHARMA",
       "name": "SUN PHARMACEUTICAL IND L",
-      "price": 2170.8,
-      "dayChg": 4.62,
+      "price": 2176.6,
+      "dayChg": 0.27,
       "score": 93,
-      "nearHighPct": 99.76,
-      "volSurge": 1.9,
-      "ret1m": 14.25,
-      "hi52": 2176,
+      "nearHighPct": 99.91,
+      "volSurge": 1.5,
+      "ret1m": 15.48,
+      "hi52": 2178.5,
       "lo52": 1583.7,
       "reasons": [
         "Above 200-day average (uptrend)",
         "Above 50-day average",
         "Above 20-day average",
         "At 100% of 52-week high — breakout zone",
-        "Rising volume (1.9x avg)",
-        "Strong 1-month momentum (+14%)"
+        "Rising volume (1.5x avg)",
+        "Strong 1-month momentum (+15%)"
       ]
     },
     {
       "sym": "SIEMENS",
       "name": "SIEMENS LTD",
-      "price": 3757.3,
-      "dayChg": -1.31,
+      "price": 3778,
+      "dayChg": 0.55,
       "score": 93,
-      "nearHighPct": 90.55,
-      "volSurge": 3.6,
-      "ret1m": 4.08,
+      "nearHighPct": 91.05,
+      "volSurge": 3.1,
+      "ret1m": 5.45,
       "hi52": 4149.4,
       "lo52": 2826,
       "reasons": [
@@ -234,41 +194,41 @@
         "Above 50-day average",
         "Above 20-day average",
         "Approaching 52-week high (91%)",
-        "Strong volume surge (3.6x avg)",
-        "Positive 1-month momentum (+4%)",
+        "Strong volume surge (3.1x avg)",
+        "Positive 1-month momentum (+5%)",
         "Tight consolidation — coiled for a move"
       ]
     },
     {
-      "sym": "LT",
-      "name": "LARSEN & TOUBRO LTD.",
-      "price": 4324.8,
-      "dayChg": 0.81,
+      "sym": "TECHM",
+      "name": "TECH MAHINDRA LIMITED",
+      "price": 958.35,
+      "dayChg": -0.25,
       "score": 88,
-      "nearHighPct": 97.41,
-      "volSurge": 1.4,
-      "ret1m": 2.7,
-      "hi52": 4440,
-      "lo52": 3288.1,
+      "nearHighPct": 97.9,
+      "volSurge": 0.6,
+      "ret1m": 9.76,
+      "hi52": 978.9,
+      "lo52": 652.05,
       "reasons": [
         "Above 200-day average (uptrend)",
         "Above 50-day average",
         "Above 20-day average",
-        "At 97% of 52-week high — breakout zone",
-        "Rising volume (1.4x avg)",
+        "At 98% of 52-week high — breakout zone",
+        "Positive 1-month momentum (+10%)",
         "Tight consolidation — coiled for a move"
       ]
     },
     {
       "sym": "EICHERMOT",
       "name": "EICHER MOTORS LTD",
-      "price": 8411,
-      "dayChg": 0.66,
+      "price": 8448.5,
+      "dayChg": 0.45,
       "score": 88,
-      "nearHighPct": 98.66,
-      "volSurge": 0.6,
-      "ret1m": 4.37,
-      "hi52": 8525,
+      "nearHighPct": 99.04,
+      "volSurge": 0.5,
+      "ret1m": 4.14,
+      "hi52": 8530,
       "lo52": 6442,
       "reasons": [
         "Above 200-day average (uptrend)",
@@ -280,14 +240,34 @@
       ]
     },
     {
+      "sym": "APOLLOHOSP",
+      "name": "APOLLO HOSPITALS ENTER. L",
+      "price": 9572.5,
+      "dayChg": -0.58,
+      "score": 88,
+      "nearHighPct": 98.48,
+      "volSurge": 0.6,
+      "ret1m": 4.05,
+      "hi52": 9720,
+      "lo52": 6696.5,
+      "reasons": [
+        "Above 200-day average (uptrend)",
+        "Above 50-day average",
+        "Above 20-day average",
+        "At 98% of 52-week high — breakout zone",
+        "Positive 1-month momentum (+4%)",
+        "Tight consolidation — coiled for a move"
+      ]
+    },
+    {
       "sym": "DIVISLAB",
       "name": "DIVI S LABORATORIES LTD",
-      "price": 12655,
-      "dayChg": -0.62,
+      "price": 12688,
+      "dayChg": 0.26,
       "score": 85,
-      "nearHighPct": 97.05,
-      "volSurge": 0.8,
-      "ret1m": 13.21,
+      "nearHighPct": 97.31,
+      "volSurge": 0.6,
+      "ret1m": 13.48,
       "hi52": 13039,
       "lo52": 5647.5,
       "reasons": [
@@ -301,39 +281,57 @@
     {
       "sym": "ETERNAL",
       "name": "ETERNAL LIMITED",
-      "price": 410.25,
-      "dayChg": -0.51,
+      "price": 403.55,
+      "dayChg": -1.63,
       "score": 85,
-      "nearHighPct": 99.09,
-      "volSurge": 1,
-      "ret1m": 11.83,
+      "nearHighPct": 97.48,
+      "volSurge": 0.8,
+      "ret1m": 10.87,
       "hi52": 414,
       "lo52": 212.6,
       "reasons": [
         "Above 200-day average (uptrend)",
         "Above 50-day average",
         "Above 20-day average",
-        "At 99% of 52-week high — breakout zone",
-        "Strong 1-month momentum (+12%)"
+        "At 97% of 52-week high — breakout zone",
+        "Strong 1-month momentum (+11%)"
+      ]
+    },
+    {
+      "sym": "LT",
+      "name": "LARSEN & TOUBRO LTD.",
+      "price": 4326.9,
+      "dayChg": 0.05,
+      "score": 80,
+      "nearHighPct": 97.45,
+      "volSurge": 0.7,
+      "ret1m": 2.8,
+      "hi52": 4440,
+      "lo52": 3288.1,
+      "reasons": [
+        "Above 200-day average (uptrend)",
+        "Above 50-day average",
+        "Above 20-day average",
+        "At 97% of 52-week high — breakout zone",
+        "Tight consolidation — coiled for a move"
       ]
     },
     {
       "sym": "KOTAKBANK",
       "name": "KOTAK MAHINDRA BANK LTD",
-      "price": 520.85,
-      "dayChg": 0.38,
-      "score": 78,
-      "nearHighPct": 96.98,
-      "volSurge": 0.9,
-      "ret1m": 3.55,
+      "price": 522.95,
+      "dayChg": 0.4,
+      "score": 80,
+      "nearHighPct": 97.37,
+      "volSurge": 0.6,
+      "ret1m": 1.39,
       "hi52": 537.05,
       "lo52": 345.5,
       "reasons": [
         "Above 200-day average (uptrend)",
         "Above 50-day average",
         "Above 20-day average",
-        "Approaching 52-week high (97%)",
-        "Positive 1-month momentum (+4%)",
+        "At 97% of 52-week high — breakout zone",
         "Tight consolidation — coiled for a move"
       ]
     }
