@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:55:25.766Z",
+  "generatedAt": "2026-12-30T21:51:17.215Z",
   "universeSize": 69,
   "scanned": 68,
   "failed": [
@@ -7,71 +7,87 @@
   ],
   "gainers": [
     {
-      "sym": "INDUSINDBK",
-      "name": "INDUSIND BANK LIMITED",
-      "price": 1020,
-      "dayChg": 3.24,
-      "ret1m": 6.13,
-      "nearHighPct": 94.63
-    },
-    {
-      "sym": "POWERGRID",
-      "name": "POWER GRID CORP. LTD.",
-      "price": 273.7,
-      "dayChg": 2.62,
-      "ret1m": 0.79,
-      "nearHighPct": 84.23
-    },
-    {
-      "sym": "WIPRO",
-      "name": "WIPRO LTD",
-      "price": 187.94,
-      "dayChg": 2.6,
-      "ret1m": -3.96,
-      "nearHighPct": 68.97
-    },
-    {
-      "sym": "ULTRACEMCO",
-      "name": "ULTRATECH CEMENT LIMITED",
-      "price": 11995,
-      "dayChg": 2.39,
-      "ret1m": -4.85,
-      "nearHighPct": 91.5
-    },
-    {
-      "sym": "BAJFINANCE",
-      "name": "BAJAJ FINANCE LIMITED",
-      "price": 1115.4,
-      "dayChg": 2.3,
-      "ret1m": 2.71,
-      "nearHighPct": 94.81
-    },
-    {
-      "sym": "GRASIM",
-      "name": "GRASIM INDUSTRIES LTD",
-      "price": 3176,
-      "dayChg": 2.14,
-      "ret1m": 0.71,
-      "nearHighPct": 93.11
+      "sym": "TRENT",
+      "name": "TRENT LTD",
+      "price": 3309.5,
+      "dayChg": 3.07,
+      "ret1m": 0.02,
+      "nearHighPct": 77.18
     },
     {
       "sym": "SUNPHARMA",
       "name": "SUN PHARMACEUTICAL IND L",
       "price": 2206.2,
-      "dayChg": 1.79,
-      "ret1m": 15.3,
-      "nearHighPct": 100
+      "dayChg": 2.66,
+      "ret1m": 11.99,
+      "nearHighPct": 101.1
     },
     {
-      "sym": "ONGC",
-      "name": "OIL AND NATURAL GAS CORP.",
-      "price": 219.55,
-      "dayChg": 1.64,
-      "ret1m": -1.63,
-      "nearHighPct": 71.4
+      "sym": "DIVISLAB",
+      "name": "DIVI S LABORATORIES LTD",
+      "price": 13290,
+      "dayChg": 2.59,
+      "ret1m": 9.31,
+      "nearHighPct": 100.08
+    },
+    {
+      "sym": "WIPRO",
+      "name": "WIPRO LTD",
+      "price": 187.94,
+      "dayChg": 2.56,
+      "ret1m": -2.9,
+      "nearHighPct": 68.97
+    },
+    {
+      "sym": "BAJFINANCE",
+      "name": "BAJAJ FINANCE LIMITED",
+      "price": 1115.4,
+      "dayChg": 2.36,
+      "ret1m": 1.64,
+      "nearHighPct": 94.81
+    },
+    {
+      "sym": "TVSMOTOR",
+      "name": "TVS MOTOR COMPANY  LTD",
+      "price": 4349,
+      "dayChg": 2.33,
+      "ret1m": -5.74,
+      "nearHighPct": 93.81
+    },
+    {
+      "sym": "GRASIM",
+      "name": "GRASIM INDUSTRIES LTD",
+      "price": 3176,
+      "dayChg": 1.57,
+      "ret1m": -1.95,
+      "nearHighPct": 93.11
+    },
+    {
+      "sym": "POWERGRID",
+      "name": "POWER GRID CORP. LTD.",
+      "price": 273.7,
+      "dayChg": 1.48,
+      "ret1m": -2.16,
+      "nearHighPct": 84.23
     }
   ],
   "losers": [
+    {
+      "sym": "TATACONSUM",
+      "name": "TATA CONSUMER PRODUCT LTD",
+      "price": 1057.2,
+      "dayChg": -6.01,
+      "ret1m": -4.95,
+      "nearHighPct": 82.42
+    },
+    {
+      "sym": "HINDALCO",
+      "name": "HINDALCO  INDUSTRIES  LTD",
+      "price": 875.05,
+      "dayChg": -4.68,
+      "ret1m": -5.63,
+      "nearHighPct": 74.41
+    },
     {
       "sym": "ICICIPRULI",
       "name": "ICICI LIFE INSURANCE LTD",
@@ -81,92 +97,55 @@
       "nearHighPct": 81.98
     },
     {
-      "sym": "BRITANNIA",
-      "name": "BRITANNIA INDUSTRIES LTD",
-      "price": 4519.9,
-      "dayChg": -4.11,
-      "ret1m": -9.74,
-      "nearHighPct": 72.08
-    },
-    {
-      "sym": "TATACONSUM",
-      "name": "TATA CONSUMER PRODUCT LTD",
-      "price": 1057.2,
-      "dayChg": -3.52,
-      "ret1m": -6.72,
-      "nearHighPct": 82.42
-    },
-    {
       "sym": "ADANIPOWER",
       "name": "ADANI POWER LTD",
       "price": 181.1,
-      "dayChg": -3.1,
-      "ret1m": -9.7,
+      "dayChg": -3.76,
+      "ret1m": -9.99,
       "nearHighPct": 71.24
-    },
-    {
-      "sym": "HINDALCO",
-      "name": "HINDALCO  INDUSTRIES  LTD",
-      "price": 875.05,
-      "dayChg": -2.96,
-      "ret1m": -3.87,
-      "nearHighPct": 74.41
     },
     {
       "sym": "DABUR",
       "name": "DABUR INDIA LTD",
       "price": 365,
-      "dayChg": -2.85,
-      "ret1m": -12.57,
+      "dayChg": -3.69,
+      "ret1m": -10.05,
       "nearHighPct": 68.35
     },
     {
-      "sym": "ADANIGREEN",
-      "name": "ADANI GREEN ENERGY LTD",
-      "price": 1036,
-      "dayChg": -2.81,
-      "ret1m": -14.73,
-      "nearHighPct": 63.5
+      "sym": "AMBUJACEM",
+      "name": "AMBUJA CEMENTS LTD",
+      "price": 320.7,
+      "dayChg": -3.32,
+      "ret1m": -18.4,
+      "nearHighPct": 55.96
     },
     {
-      "sym": "VEDL",
-      "name": "VEDANTA LIMITED",
-      "price": 217.39,
-      "dayChg": -2.52,
-      "ret1m": -10.73,
-      "nearHighPct": 27.34
+      "sym": "BEL",
+      "name": "BHARAT ELECTRONICS LTD",
+      "price": 401.2,
+      "dayChg": -3.04,
+      "ret1m": -2.3,
+      "nearHighPct": 84.74
+    },
+    {
+      "sym": "VBL",
+      "name": "VARUN BEVERAGES LIMITED",
+      "price": 410.05,
+      "dayChg": -3,
+      "ret1m": -6.83,
+      "nearHighPct": 73.78
     }
   ],
   "watchlist": [
     {
-      "sym": "DIVISLAB",
-      "name": "DIVI S LABORATORIES LTD",
-      "price": 13290,
-      "dayChg": 0.28,
-      "score": 96,
-      "nearHighPct": 99.94,
-      "volSurge": 1.8,
-      "ret1m": 9.53,
-      "hi52": 13298,
-      "lo52": 5647.5,
-      "reasons": [
-        "Above 200-day average (uptrend)",
-        "Above 50-day average",
-        "Above 20-day average",
-        "At 100% of 52-week high — breakout zone",
-        "Rising volume (1.8x avg)",
-        "Positive 1-month momentum (+10%)",
-        "Tight consolidation — coiled for a move"
-      ]
-    },
-    {
       "sym": "EICHERMOT",
       "name": "EICHER MOTORS LTD",
       "price": 8362.5,
-      "dayChg": -0.45,
+      "dayChg": -0.91,
       "score": 88,
       "nearHighPct": 98.04,
-      "volSurge": 0.8,
+      "volSurge": 0.6,
       "ret1m": 3.62,
       "hi52": 8530,
       "lo52": 6442,
@@ -180,52 +159,53 @@
       ]
     },
     {
+      "sym": "DIVISLAB",
+      "name": "DIVI S LABORATORIES LTD",
+      "price": 13290,
+      "dayChg": 2.59,
+      "score": 88,
+      "nearHighPct": 100.08,
+      "volSurge": 0.9,
+      "ret1m": 9.31,
+      "hi52": 13280,
+      "lo52": 5647.5,
+      "reasons": [
+        "Above 200-day average (uptrend)",
+        "Above 50-day average",
+        "Above 20-day average",
+        "At 100% of 52-week high — breakout zone",
+        "Positive 1-month momentum (+9%)",
+        "Tight consolidation — coiled for a move"
+      ]
+    },
+    {
       "sym": "SUNPHARMA",
       "name": "SUN PHARMACEUTICAL IND L",
       "price": 2206.2,
-      "dayChg": 1.79,
+      "dayChg": 2.66,
       "score": 85,
-      "nearHighPct": 100,
-      "volSurge": 1,
-      "ret1m": 15.3,
-      "hi52": 2206.2,
+      "nearHighPct": 101.1,
+      "volSurge": 0.7,
+      "ret1m": 11.99,
+      "hi52": 2182.2,
       "lo52": 1583.7,
       "reasons": [
         "Above 200-day average (uptrend)",
         "Above 50-day average",
         "Above 20-day average",
-        "At 100% of 52-week high — breakout zone",
-        "Strong 1-month momentum (+15%)"
-      ]
-    },
-    {
-      "sym": "ETERNAL",
-      "name": "ETERNAL LIMITED",
-      "price": 413.5,
-      "dayChg": 0.28,
-      "score": 85,
-      "nearHighPct": 99.52,
-      "volSurge": 1,
-      "ret1m": 10.68,
-      "hi52": 415.5,
-      "lo52": 212.6,
-      "reasons": [
-        "Above 200-day average (uptrend)",
-        "Above 50-day average",
-        "Above 20-day average",
-        "At 100% of 52-week high — breakout zone",
-        "Strong 1-month momentum (+11%)"
+        "At 101% of 52-week high — breakout zone",
+        "Strong 1-month momentum (+12%)"
       ]
     },
     {
       "sym": "CIPLA",
       "name": "CIPLA LTD",
       "price": 1513.5,
-      "dayChg": 0.03,
+      "dayChg": -1.65,
       "score": 78,
       "nearHighPct": 94.9,
-      "volSurge": 0.8,
-      "ret1m": 3.98,
+      "volSurge": 0.9,
+      "ret1m": 4,
       "hi52": 1594.9,
       "lo52": 1165.7,
       "reasons": [
@@ -238,14 +218,34 @@
       ]
     },
     {
+      "sym": "INDUSINDBK",
+      "name": "INDUSIND BANK LIMITED",
+      "price": 1020,
+      "dayChg": 0.99,
+      "score": 78,
+      "nearHighPct": 94.63,
+      "volSurge": 1,
+      "ret1m": 7.37,
+      "hi52": 1077.85,
+      "lo52": 750.5,
+      "reasons": [
+        "Above 200-day average (uptrend)",
+        "Above 50-day average",
+        "Above 20-day average",
+        "Approaching 52-week high (95%)",
+        "Positive 1-month momentum (+7%)",
+        "Tight consolidation — coiled for a move"
+      ]
+    },
+    {
       "sym": "BANKBARODA",
       "name": "BANK OF BARODA",
       "price": 293.85,
-      "dayChg": 1.15,
+      "dayChg": -0.39,
       "score": 78,
       "nearHighPct": 90.28,
-      "volSurge": 0.5,
-      "ret1m": 5.89,
+      "volSurge": 0.4,
+      "ret1m": 3.83,
       "hi52": 325.5,
       "lo52": 223.82,
       "reasons": [
@@ -253,19 +253,38 @@
         "Above 50-day average",
         "Above 20-day average",
         "Approaching 52-week high (90%)",
-        "Positive 1-month momentum (+6%)",
+        "Positive 1-month momentum (+4%)",
         "Tight consolidation — coiled for a move"
+      ]
+    },
+    {
+      "sym": "ETERNAL",
+      "name": "ETERNAL LIMITED",
+      "price": 413.5,
+      "dayChg": 0.33,
+      "score": 78,
+      "nearHighPct": 99.88,
+      "volSurge": 0.7,
+      "ret1m": 8.3,
+      "hi52": 414,
+      "lo52": 212.6,
+      "reasons": [
+        "Above 200-day average (uptrend)",
+        "Above 50-day average",
+        "Above 20-day average",
+        "At 100% of 52-week high — breakout zone",
+        "Positive 1-month momentum (+8%)"
       ]
     },
     {
       "sym": "BAJFINANCE",
       "name": "BAJAJ FINANCE LIMITED",
       "price": 1115.4,
-      "dayChg": 2.3,
+      "dayChg": 2.36,
       "score": 70,
       "nearHighPct": 94.81,
-      "volSurge": 1,
-      "ret1m": 2.71,
+      "volSurge": 0.5,
+      "ret1m": 1.64,
       "hi52": 1176.4,
       "lo52": 787.9,
       "reasons": [
@@ -280,11 +299,11 @@
       "sym": "TITAN",
       "name": "TITAN COMPANY LIMITED",
       "price": 4795.2,
-      "dayChg": 0.49,
+      "dayChg": 0.07,
       "score": 70,
       "nearHighPct": 92.45,
-      "volSurge": 0.5,
-      "ret1m": 1.81,
+      "volSurge": 0.4,
+      "ret1m": 1.7,
       "hi52": 5186.7,
       "lo52": 3825,
       "reasons": [
@@ -296,33 +315,14 @@
       ]
     },
     {
-      "sym": "GRASIM",
-      "name": "GRASIM INDUSTRIES LTD",
-      "price": 3176,
-      "dayChg": 2.14,
-      "score": 70,
-      "nearHighPct": 93.11,
-      "volSurge": 1.3,
-      "ret1m": 0.71,
-      "hi52": 3411.1,
-      "lo52": 2502.5,
-      "reasons": [
-        "Above 200-day average (uptrend)",
-        "Above 50-day average",
-        "Above 20-day average",
-        "Approaching 52-week high (93%)",
-        "Tight consolidation — coiled for a move"
-      ]
-    },
-    {
       "sym": "SIEMENS",
       "name": "SIEMENS LTD",
       "price": 3745.4,
-      "dayChg": -1.2,
+      "dayChg": -1,
       "score": 70,
       "nearHighPct": 90.26,
-      "volSurge": 0.3,
-      "ret1m": 0.99,
+      "volSurge": 0.4,
+      "ret1m": 0.41,
       "hi52": 4149.4,
       "lo52": 2826,
       "reasons": [
